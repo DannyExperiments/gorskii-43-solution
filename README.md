@@ -1,7 +1,7 @@
 # The Red Letters of Gorskii 43
 
 [![Reproducible checks](assets/verification.svg)](REPRODUCIBILITY.md)
-[![Zenodo version DOI](assets/doi.svg)](CITATION.cff)
+[![Zenodo version DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25131807.svg)](https://doi.org/10.5281/zenodo.25131807)
 
 **Иосиф Заонега · Iosif (Joseph) Zaonega.** A monk writing a calendar dated June 1654 asks the reader to find his name in red writing. He gives separate clues for his personal name and byname. We read **Иосиѳъ Заѡнѣга** on folio 79v of the [Russian State Library, A. V. Gorskii collection, fond 79, no. 43](https://lib-fond.ru/lib-rgb/79/f79-43/). The thirteen signs answer both parts of his riddle.
 
@@ -47,6 +47,6 @@ DannyExperiments directed the research. OpenAI Codex conducted the decipherment 
 
 DannyExperiments (2026). *The Red Letters of Gorskii 43 — A Complete Solution to the Name Riddle of June 1654*. Research preprint, version 1.0.0.
 
-Zenodo version identifier **10.5281/zenodo.25131807**. This DOI resolves upon publication of the Zenodo record.
+[DOI 10.5281/zenodo.25131807](https://doi.org/10.5281/zenodo.25131807) · [Zenodo record](https://zenodo.org/records/25131807) · [GitHub release v1.0.0](https://github.com/DannyExperiments/gorskii-43-solution/releases/tag/v1.0.0)
 
 [Source code for the paper](paper/manuscript.py) · [References](paper/references.bib) · [Citation metadata](CITATION.cff) · [Research disclosure](AI_DISCLOSURE.md) · [License status](LICENSE_STATUS.md)
