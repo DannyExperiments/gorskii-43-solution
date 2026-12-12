@@ -1,0 +1,27 @@
+{
+  "title": "The Red Letters of Gorskii 43 — A Complete Solution to the Name Riddle of June 1654",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {
+      "name": "DannyExperiments"
+    }
+  ],
+  "version": "1.0.0",
+  "doi": "10.5281/zenodo.25131807",
+  "language": "eng",
+  "description": "<p>In a calendar dated June 1654, a monk invites the reader to find his personal name and byname in red writing. We read thirteen upright signs on folio 79v of Russian State Library, Gorskii collection, fond 79, no. 43, as <strong>Иосиѳъ Заѡнѣга</strong>, modern Иосиф Заонега (Iosif Zaonega).</p>\n<p>The lunar table has thirty numbered positions. Five further pairs of red letters follow the same vertical arrangement. Reading down each pair from left to right gives ИО СИ ѲЪ ЗА ѠН. Three upright letters on the upper border supply ѢГА. We compare the reading with the grammatical clues, the Moscow grammar of 1648 and seventeenth-century attestations of the byname. The paper retains the hard sign in the inscription and discusses the soft sign suggested by the clue.</p>\n<p>With three signs masked, one layout among 844,800 matches the calendar index and dictionary headings. A broader vocabulary yields three additional arrangements. Two programs reproduce these retrospective comparisons from the transcribed signs. Source links, coordinates, the interactive reader and instructions to rebuild the comparisons accompany the preprint.</p>\n<p>N. V. Butskikh listed the riddle as undeciphered in 2024, entry XVII.29. Andrew Beling established the June 1654 date. To our knowledge, this is the first reported solution of both names. The accompanying priority review documents the limits of the search.</p>",
+  "keywords": [
+    "historical cryptography",
+    "Slavonic palaeography",
+    "Russian manuscripts",
+    "colophons",
+    "Paschal tables",
+    "Church Slavonic",
+    "Gorskii 43",
+    "Iosif Zaonega"
+  ],
+  "access_right": "open",
+  "license": "other-closed",
+  "notes": "DannyExperiments directed the research. OpenAI Codex deciphered the inscription and prepared the text, diagrams and verification programs. Two additional AI readers examined the identified folio. This research preprint has not undergone specialist peer review. Files are publicly readable. No blanket reuse license is granted. Third-party materials retain their respective terms."
+}

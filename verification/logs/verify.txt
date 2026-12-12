@@ -1,0 +1,17 @@
+Year remainders [246, 7, 22, 18]
+Byname inventory according to the Moscow grammar заѣѡгн
+Ordinary rectangular paths
+(1, 1, 'row') исѳзѡоиъан
+(1, 1, 'column') иосиѳъзаѡн
+(1, -1, 'row') ѡзѳсинаъио
+(1, -1, 'column') ѡнзаѳъсиио
+(-1, 1, 'row') оиъанисѳзѡ
+(-1, 1, 'column') оиисъѳазнѡ
+(-1, -1, 'row') наъиоѡзѳси
+(-1, -1, 'column') нѡазъѳисои
+Tests. Try both readings of two letters and both header directions.
+Fits to independently attested given name and the six-letter inventory 2
+header direction 1 grid (1, 1, 'column') иосиѳъ заѡнѣга => иосиф заонега
+header direction -1 grid (1, 1, 'column') иосиѳъ заѡнагѣ => иосиф заонаге
+In normal left-to-right order on the upper strip ('иосиѳъ', 'заѡнѣга')
+This checks the transcription and rule, not authorship or priority.

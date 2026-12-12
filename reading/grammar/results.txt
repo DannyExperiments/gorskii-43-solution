@@ -1,0 +1,23 @@
+Inputs ИО СИ ѲЪ ЗА ѠН | ѢГА
+Soft signs in the thirteen positions 0
+Given self-vowels, consonants, semivowels, attached signs ИОИ СѲ С Ъ
+Byname self-vowels, consonants, semivowels, attached signs АѠѢА ЗНГ ЗН -
+1619 ordinal roles ЗАѢѠГМ six occurrences False distinct types False
+Pairs isolated by the residual classes alone ['ИО'] []
+Allowed letters directly below З if that cell is hidden -
+ѢГА one-letter changes giving a thin ending and all pair roles []
+АГѢ one-letter changes giving a thin ending and all pair roles []
+Preserving pair membership, requiring the thin yer 0 of 23040
+Preserving pair membership, allowing either yer 0 of 23040
+Restoring table order and orientation, either yer 0 of 6
+Cell strings before the rim -
+1648 ordinal roles ЗАѢѠГН six occurrences False distinct types True
+Pairs isolated by the residual classes alone ['ИО'] ['ЗА']
+Allowed letters directly below З if that cell is hidden АЕИІОѢѠѴ
+ѢГА one-letter changes giving a thin ending and all pair roles [(6, 'Ъ', 'Ь')]
+АГѢ one-letter changes giving a thin ending and all pair roles [(6, 'Ъ', 'Ь')]
+Preserving pair membership, requiring the thin yer 0 of 23040
+Preserving pair membership, allowing either yer 24 of 23040
+Restoring table order and orientation, either yer 6 of 6
+Cell strings before the rim ИОСИѲЪЗАНѠ ИОСИѲЪЗАѠН ОИСИѲЪЗАНѠ ОИСИѲЪЗАѠН
+No name dictionary used. No image or grammatical interpretation verified by the count.

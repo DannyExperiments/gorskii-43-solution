@@ -1,0 +1,21 @@
+Individually compatible calendar strings 37 headings 62 running word types 512
+Hit: signed columns (minus = flipped), edge direction, insertion point, cut, words
+Input ио си ф? з? он | ?га | headings | all pair orders
+Trials 844800 hits 1
+(3, 4, 5, 6, 7) 1 10 6 иосиф заонега
+Input ио си ф? з? он | ?га | all tokens | all pair orders
+Trials 844800 hits 4
+(3, 4, 5, 6, 7) 1 10 6 иосиф заонега
+(3, 4, 5, 6, -7) 1 7 6 иосиф загайно
+(3, 4, 5, 6, -7) -1 6 5 иосиф рагозино
+(3, 4, 5, 6, -7) -1 7 6 иосиф загайно
+Input ио си ф? з? он | ?га | all tokens | table order
+Trials 220 hits 1
+(3, 4, 5, 6, 7) 1 10 6 иосиф заонега
+Input ио си фъ за он | ега | headings | all pair orders
+Trials 844800 hits 1
+(3, 4, 5, 6, 7) 1 10 6 иосиф заонега
+Input ио си фъ за он | ега | all tokens | all pair orders
+Trials 844800 hits 1
+(3, 4, 5, 6, 7) 1 10 6 иосиф заонега
+Counts concern supplied transcriptions and finite vocabularies.

@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src blob: https://img.lib-fond.ru; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Read the thirteen signs | Gorskii 43</title>
+<style>
+:root{--ink:#153c3b;--red:#8d3521;--pale:#f3e2ce;--line:#c6cfc3;--paper:#faf8f2;--soft:#e3ebe5;--serif:Georgia,"Noto Serif","DejaVu Serif",serif;color:var(--ink);background:var(--paper);font:16px/1.5 system-ui,sans-serif}*{box-sizing:border-box}
+body{margin:0}header{background:var(--ink);color:var(--paper);padding:28px 0 32px}.wrap{max-width:950px;margin:auto;padding:0 clamp(15px,4vw,50px)}.over{font:bold .75rem/1.4 system-ui,sans-serif;letter-spacing:.11em;text-transform:uppercase}header .over{color:#f0ca9b}h1,h2{font-family:var(--serif);line-height:1.18}h1{font-size:clamp(1.9rem,4.3vw,3.05rem);margin:12px 0}header p{margin:0;max-width:69ch}main{padding-bottom:40px}a{color:#155450;text-underline-offset:.22em}section{padding:25px 0;border-bottom:1px solid var(--line)}h2{font-size:1.45rem;margin:0 0 13px}p{margin:.45em 0 1em}
+button,input::file-selector-button{border:1px solid #859e92;font:bold .94rem/1.4 system-ui,sans-serif;border-radius:5px;background:transparent;padding:10px 15px;color:var(--ink);cursor:pointer}button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #c28633;outline-offset:3px}
+button[aria-pressed=true],button:hover,input::file-selector-button:hover{background:var(--ink);color:white}button:disabled{opacity:.45;cursor:default}.controls{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.row{display:flex;align-items:center;justify-content:space-between;gap:15px}.small{font-size:.88rem;color:#425e54}.grid{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin:17px 0 10px}
+.cell{padding:0;display:grid;grid-template-rows:1fr .5fr 1fr;align-items:center;justify-items:center;text-align:center;height:clamp(110px,17vw,160px);background:var(--pale);border:1.5px solid transparent;font:600 clamp(1.2rem,4vw,2.3rem)/1 var(--serif);color:var(--red);border-radius:3px;min-width:0}
+.cell.ordinary{background:var(--soft);color:var(--ink)}.ordinary span:last-child{color:var(--red)}.cell small{font:700 .78rem system-ui,sans-serif}.cell.ordinary small{font-size:.67rem}.edge{margin:10px 0 16px;display:grid;grid-template-columns:minmax(120px,1fr) 2fr;align-items:center;gap:12px}.edge button{color:var(--red);font:bold 1.55rem var(--serif);background:var(--pale);border-color:transparent;letter-spacing:.12em}.cell[aria-pressed=true],.cell:hover:not(.ordinary),.edge button[aria-pressed=true],.edge button:hover{color:white;background:var(--ink)}.reading{font:bold clamp(1.1rem,3.6vw,2rem)/1.4 var(--serif);overflow-wrap:anywhere;letter-spacing:.04em;display:block;color:var(--red);padding-bottom:12px}#meaning{min-height:4.2em;margin:9px 0}.result{padding:18px 20px;background:var(--soft);border-left:4px solid var(--ink);margin-top:17px}.result p{margin:0}label{font-size:.9rem;display:inline-flex;align-items:center;gap:5px}input[type=checkbox]{width:17px;height:17px;accent-color:var(--ink)}input[type=file]{max-width:100%;font-size:.83rem}.photo{background:#e7e8df;margin:16px 0}canvas{width:100%;display:block;height:auto}.photo[hidden]{display:none}.foot{padding:22px 0 40px;max-width:78ch}#state{margin-left:auto}#photoLabel{padding:8px 12px}.status{padding-top:8px;color:var(--red)}@media(max-width:470px){header{padding:22px 0}.controls button{font-size:.87rem;padding:10px 11px}.grid{gap:2px}.edge{grid-template-columns:1fr 1.25fr}.edge button{font-size:1.25rem}.result{padding:14px}.over{font-size:.68rem}.cell small{font-size:.65rem}#state{width:100%;margin:0}}
+</style>
+<header><div class="wrap"><div class="over">DannyExperiments &nbsp; / &nbsp; Russian State Library &nbsp; / &nbsp; Gorskii 79/43</div>
+<h1>Read the thirteen signs</h1>
+<p>On folio 79v a thirty-day table has five spare columns. Follow each pair down, then move right. The last group sits on the upper border.</p></div></header>
+<main class="wrap">
+<section>
+<div class="row"><h2>The final band</h2><span class="over">Diagram</span></div>
+<div class="grid" id="pairs">
+<div class="cell ordinary"><span>КѲ</span><small>29</small><span>Ш</span></div>
+<div class="cell ordinary"><span>Л</span><small>30</small><span>К</span></div>
+</div>
+<div class="edge"><button type="button" id="edge" aria-label="Upper border"></button><div class="small">Three upright signs on the upper edge. The transition is inferred.</div></div>
+<div class="controls"><button id="back" type="button">Previous</button><button id="next" type="button">Next group</button><button id="all" type="button">Read all</button><span class="small" id="state"></span></div>
+<div class="result" aria-live="polite"><output class="reading" id="name"></output><p id="meaning"></p></div>
+<div class="controls" style="margin-top:15px"><label><input type="checkbox" id="rev">Reverse the border</label><label><input type="checkbox" id="mask">Hide three disputed signs</label><label><input type="checkbox" id="rows">Read the rows across</label></div>
+</section>
+<section>
+<h2>Compare the photograph</h2>
+<p>The diagram is a transcription. Open the <a href="https://img.lib-fond.ru/%D0%A0%D0%93%D0%91/%D0%A4.79%20%D0%A1%D0%BE%D0%B1%D1%80%D0%B0%D0%BD%D0%B8%D0%B5%20%D1%80%D1%83%D0%BA%D0%BE%D0%BF%D0%B8%D1%81%D0%BD%D1%8B%D1%85%20%D0%BA%D0%BD%D0%B8%D0%B3%20%D0%BF%D1%80%D0%BE%D1%82.%20%D0%90.%20%D0%92.%20%D0%93%D0%BE%D1%80%D1%81%D0%BA%D0%BE%D0%B3%D0%BE/JPG/%D1%84.79%20%E2%84%9643/DSC_5042.JPG" target="_blank" rel="noreferrer">library photograph of opening 187</a> or load the original below. No photograph is embedded. Your selected file stays on this device.</p>
+<div class="controls"><button type="button" id="load">View library image</button><input type="file" id="local" accept=".jpg,.jpeg,image/jpeg" aria-label="Choose your copy of DSC_5042.JPG"></div>
+<div id="status" class="small status" role="status"></div>
+<div class="photo" id="photo" hidden><canvas id="lens" width="1170" height="310" aria-label="Detail of manuscript with the selected signs outlined"></canvas><div class="small" id="photoLabel"></div></div>
+<p class="small">The library button requests one JPEG from img.lib-fond.ru. A file you select locally is checked against the SHA-256 for the 4,288 × 2,848 original. View other groups by selecting them above.</p>
+</section>
+<section>
+<h2>What to look for</h2>
+<p>The lower sign after Ѳ resembles the Ъ beneath day 10. The grammatical clue suggests Ь, the sign beneath day 2. Both spellings identify Joseph. On the edge, compare the first sign with Ѣ beneath day 1. The ruling touches the top stroke.</p>
+<p>Other seventeenth-century records attest the full byname Заонега. Reading the edge backwards preserves the letter inventory but loses that historical match. The shorter Онега leaves the pair ЗА unused.</p>
+</section>
+<p class="small foot">A reading aid for <i>The Red Letters of Gorskii 43</i>, version 1.0.0. Open the <a href="https://lib-fond.ru/lib-rgb/79/f79-43/" target="_blank" rel="noreferrer">manuscript catalogue</a> for the full volume. The invitation is on opening 237 and the grammar clues on 238. The diagrams and reading order are editorial.</p>
+</main>
+<script>
+"use strict";
+const records=[
+ {
+  "order": "1",
+  "address": "5.3.U",
+  "letter": "И",
+  "left": "1098",
+  "top": "1759",
+  "right": "1202",
+  "bottom": "1840",
+  "note": "Compare day 20 and the Н at position 10."
+ },
+ {
+  "order": "2",
+  "address": "5.3.L",
+  "letter": "О",
+  "left": "1098",
+  "top": "1857",
+  "right": "1202",
+  "bottom": "1942",
+  "note": "Compare day 3."
+ },
+ {
+  "order": "3",
+  "address": "5.4.U",
+  "letter": "С",
+  "left": "1257",
+  "top": "1760",
+  "right": "1353",
+  "bottom": "1844",
+  "note": "Compare day 24."
+ },
+ {
+  "order": "4",
+  "address": "5.4.L",
+  "letter": "И",
+  "left": "1257",
+  "top": "1864",
+  "right": "1353",
+  "bottom": "1946",
+  "note": "Matches position 1."
+ },
+ {
+  "order": "5",
+  "address": "5.5.U",
+  "letter": "Ѳ",
+  "left": "1409",
+  "top": "1765",
+  "right": "1509",
+  "bottom": "1852",
+  "note": "Oval with an internal stroke. Compare 9 in 29 and the key at 16."
+ },
+ {
+  "order": "6",
+  "address": "5.5.L",
+  "letter": "Ъ",
+  "left": "1409",
+  "top": "1867",
+  "right": "1509",
+  "bottom": "1953",
+  "note": "Compare 10. The clue appears to require Ь."
+ },
+ {
+  "order": "7",
+  "address": "5.6.U",
+  "letter": "З",
+  "left": "1578",
+  "top": "1769",
+  "right": "1692",
+  "bottom": "1857",
+  "note": "Compare day 9."
+ },
+ {
+  "order": "8",
+  "address": "5.6.L",
+  "letter": "А",
+  "left": "1578",
+  "top": "1870",
+  "right": "1692",
+  "bottom": "1959",
+  "note": "Faint diagonal stroke. Compare days 4 and 11 for А and Л."
+ },
+ {
+  "order": "9",
+  "address": "5.7.U",
+  "letter": "Ѡ",
+  "left": "1768",
+  "top": "1772",
+  "right": "1870",
+  "bottom": "1858",
+  "note": "Two lobes. Distinct from the O at position 2."
+ },
+ {
+  "order": "10",
+  "address": "5.7.L",
+  "letter": "Н",
+  "left": "1768",
+  "top": "1876",
+  "right": "1870",
+  "bottom": "1958",
+  "note": "Compare day 22."
+ },
+ {
+  "order": "11",
+  "address": "rim.1",
+  "letter": "Ѣ",
+  "left": "1500",
+  "top": "713",
+  "right": "1586",
+  "bottom": "779",
+  "note": "Top ruling touches the letter. Compare 1 and 10."
+ },
+ {
+  "order": "12",
+  "address": "rim.2",
+  "letter": "Г",
+  "left": "1684",
+  "top": "728",
+  "right": "1751",
+  "bottom": "779",
+  "note": "Compare day 25."
+ },
+ {
+  "order": "13",
+  "address": "rim.3",
+  "letter": "А",
+  "left": "1840",
+  "top": "729",
+  "right": "1906",
+  "bottom": "781",
+  "note": "Last occupied upright compartment."
+ }
+];
+const $=s=>document.getElementById(s);
+const buttons=[], hidden=new Set([5,7,10]), groups=[[0,1],[2,3],[4,5],[6,7],[8,9],[10,11,12]];
+let step=0,img=null,serial=0;
+const labels=[
+"И and О occupy the first position after the black numeral for 30. Start at the top of column 3 and read down.",
+"С and И complete the first four letters of the personal name. Compare the second И with the first.",
+"The oval with an internal stroke is Ѳ. Below it, Ъ marks the end of the personal name, modern Иосиф.",
+"З and А begin the byname. Inspect the faint diagonal stroke of А beneath З.",
+"Ѡ and Н complete the last pair in the table. The omega differs from the О in the first pair.",
+"The upper border completes Заѡнѣга. All thirteen upright signs now read Иосиѳъ Заѡнѣга, modern Иосиф Заонега."
+];
+function select(i){step=i;render()}
+for(let i=0;i<5;i++){
+ const b=document.createElement("button");b.type="button";b.className="cell";b.setAttribute("aria-label","Column "+(i+3));b.addEventListener("click",()=>select(i));buttons.push(b);$("pairs").append(b)
+}
+buttons.push($("edge"));$('edge').onclick=()=>select(5);
+$('next').onclick=()=>select(Math.min(5,step+1));$('back').onclick=()=>select(Math.max(0,step-1));$('all').onclick=()=>select(5);
+for(const k of ['rev','mask','rows']) $(k).onchange=()=>select(5);
+function render(){
+ const mask=$('mask').checked, rev=$('rev').checked, rows=$('rows').checked;
+ const letter=i=>mask&&hidden.has(i)?"?":records[i].letter;
+ buttons.forEach((b,j)=>{
+  b.setAttribute('aria-pressed',String(step===j));
+  if(j<5){
+    b.replaceChildren();
+    for(const [tag,t] of [['span',letter(j*2)],['small',rows?'→':'↓'],['span',letter(j*2+1)]]){
+      const e=document.createElement(tag);e.textContent=t;b.append(e)
+    }
+  }else{b.textContent=groups[5].map(letter).join(' ')}
+ });
+ const cells=rows?[0,2,4,6,8,1,3,5,7,9]:[0,1,2,3,4,5,6,7,8,9], border=rev?[12,11,10]:[10,11,12];
+ const read=[...cells,...border].filter(k=>k>=10?step===5:k<=(2*step+1)).map(letter).join("");
+ $('name').textContent=rows?read:read.slice(0,6)+(read.length>6?' '+read.slice(6):'');
+ $('state').textContent='Group '+(step+1)+' of 6';$('back').disabled=step===0;$('next').disabled=step===5;
+ $('meaning').textContent=rows?"Across the two rows, the personal name disappears. The diagram still shows each sign in its physical position.":mask?"Question marks hide the ending, the letter below З and the first border sign. The comparison search lets each gap match one letter. A final sign may disappear in modern spelling.":rev&&step===5?"Reversing the edge gives Заѡнагѣ. The grammar alone cannot decide which direction to use.":labels[step];
+ if(img) lens()
+}
+function lens(){
+ const c=$('lens'),g=c.getContext('2d');
+ const [x,y,w,h]=step===5?[1408,670,511,155]:[754,1701,1157,303];
+ c.width=w;c.height=h;g.drawImage(img,x,y,w,h,0,0,w,h);
+ function box(i,fill){
+  const a=records[i],b=[a.left-x,a.top-y,a.right-a.left,a.bottom-a.top];
+  if(fill){g.fillStyle="#f2dfc4";g.fillRect(...b);g.fillStyle="#812e1f";g.font="bold 28px serif";g.fillText("?",b[0]+b[2]*.44,b[1]+b[3]*.66)}
+  else{g.lineWidth=3;g.strokeStyle="#044849";g.strokeRect(...b)}
+ }
+ if($('mask').checked)hidden.forEach(i=>box(i,true));
+ groups[step].forEach(i=>box(i,false));
+ $('photoLabel').textContent=(step===5?'Upper border':'Last band, column '+(step+3))+' · The outlines mark the chosen signs.';
+ $('photo').hidden=false;
+}
+function show(src,id,verified){
+ const pic=new Image();pic.referrerPolicy="no-referrer";
+ const revoke=()=>{if(verified)URL.revokeObjectURL(src)};
+ pic.onload=()=>{revoke();if(id!==serial)return;if(pic.naturalWidth!==4288||pic.naturalHeight!==2848){$('status').textContent="Unexpected dimensions. Choose the full library JPEG.";return}
+ img=pic;$('status').textContent=verified?"Local photograph verified by SHA-256.":"Photograph loaded from the library. For a checksum test, choose a saved copy.";lens()};
+ pic.onerror=()=>{revoke();if(id===serial)$('status').textContent="The image could not be displayed. Use the library link and choose the saved JPEG."};
+ pic.src=src;
+}
+function resetPhoto(){img=null;$('photo').hidden=true;return ++serial}
+$('load').onclick=()=>{const i=resetPhoto();$('status').textContent="Requesting the original from the library…";show("https://img.lib-fond.ru/%D0%A0%D0%93%D0%91/%D0%A4.79%20%D0%A1%D0%BE%D0%B1%D1%80%D0%B0%D0%BD%D0%B8%D0%B5%20%D1%80%D1%83%D0%BA%D0%BE%D0%BF%D0%B8%D1%81%D0%BD%D1%8B%D1%85%20%D0%BA%D0%BD%D0%B8%D0%B3%20%D0%BF%D1%80%D0%BE%D1%82.%20%D0%90.%20%D0%92.%20%D0%93%D0%BE%D1%80%D1%81%D0%BA%D0%BE%D0%B3%D0%BE/JPG/%D1%84.79%20%E2%84%9643/DSC_5042.JPG",i,false)};
+$('local').onchange=async e=>{
+ const file=e.target.files[0];if(!file)return;const id=resetPhoto();
+ try{
+ if(file.size>12000000)throw new Error("Unexpected file size.");
+ if(!window.crypto||!crypto.subtle)throw new Error("This browser cannot check the file digest.");
+ const digest=Array.from(new Uint8Array(await crypto.subtle.digest("SHA-256",await file.arrayBuffer())),x=>x.toString(16).padStart(2,"0")).join("");
+ if(id!==serial)return;if(digest!=="e1dadf1c0fc80dfaa3214bac32948516a1f94fefd208d16b9d77e5b86b5e1dfc")throw new Error("This is not the original library JPEG.");
+ show(URL.createObjectURL(file),id,true)
+ }catch(error){if(id===serial)$("status").textContent=error.message+" Please use the full opening 187."}
+};
+render()
+</script>
+</html>

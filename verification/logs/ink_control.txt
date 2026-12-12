@@ -1,0 +1,8 @@
+threshold 65 projections [1 10 end rim] [5, -3, -9, 9] ink runs [1 2 10 end rim] [2, 1, 2, 2, 2] header ink pixels [0, 0, 0, 0, 868, 499, 660]
+threshold 75 projections [1 10 end rim] [5, -4, -10, 9] ink runs [1 2 10 end rim] [2, 1, 2, 2, 2] header ink pixels [0, 0, 0, 0, 811, 453, 606]
+threshold 85 projections [1 10 end rim] [6, -4, -9, 8] ink runs [1 2 10 end rim] [2, 1, 2, 2, 2] header ink pixels [0, 0, 0, 0, 737, 413, 564]
+threshold 95 projections [1 10 end rim] [5, -4, -9, 9] ink runs [1 2 10 end rim] [2, 1, 2, 2, 2] header ink pixels [0, 0, 0, 0, 681, 366, 506]
+threshold 105 projections [1 10 end rim] [5, -4, -9, 8] ink runs [1 2 10 end rim] [2, 1, 2, 2, 2] header ink pixels [0, 0, 0, 0, 613, 316, 452]
+threshold 115 projections [1 10 end rim] [5, -5, -9, 8] ink runs [1 2 10 end rim] [2, 1, 2, 2, 2] header ink pixels [0, 0, 0, 0, 532, 262, 379]
+threshold 125 projections [1 10 end rim] [4, -8, -10, 8] ink runs [1 2 10 end rim] [2, 1, 2, 2, 2] header ink pixels [0, 0, 0, 0, 456, 222, 290]
+Speck to right of frame A, peak red minus green 92

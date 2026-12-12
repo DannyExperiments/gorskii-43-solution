@@ -1,0 +1,13 @@
+calendar 938 854c0bfed5d1b5672efc2540d742be35f8a35a2a08ec4f587472b6b58e2adb37
+broader 1312 d1eff045937e6e6d14758649ee6a3415ff36e496cfc63ee20a6d4f1315db6370
+headings 3064 dda221670879dd31d4b065ee4eb905bdb14f7b994c3a3390f7bd0b2f002c432a
+words 38597 cde6b1eba0dc61d5647c148de907ccf1c081ebd0614aa37dd8e8a79ffde5eae5
+Individually compatible strings calendar 37
+Individually compatible strings broader 42
+Individually compatible strings headings 62
+Individually compatible strings words 512
+calendar headings 1 full and reduced results identical
+calendar words 4 full and reduced results identical
+broader headings 1 full and reduced results identical
+broader words 4 full and reduced results identical
+The only heading containing all six normalized Moscow types is заонега.

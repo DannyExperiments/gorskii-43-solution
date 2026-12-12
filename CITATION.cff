@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "Please cite the research preprint and accompanying evidence."
+title: "The Red Letters of Gorskii 43 — A Complete Solution to the Name Riddle of June 1654"
+type: software
+authors:
+  - name: "DannyExperiments"
+version: "1.0.0"
+doi: "10.5281/zenodo.25131807"
+repository-code: "https://github.com/DannyExperiments/gorskii-43-solution"
+abstract: >-
+  A monk's invitation in a calendar dated June 1654 asks for his personal
+  name and byname. Thirteen red signs on folio 79v of Russian State Library,
+  Gorskii 79/43, read Иосиѳъ Заѡнѣга, modern Иосиф Заонега.
+keywords:
+  - historical cryptography
+  - Slavonic palaeography
+  - Russian manuscripts
+  - colophons
+  - Paschal tables
+  - Church Slavonic
+  - Gorskii 43
+  - Iosif Zaonega
+preferred-citation:
+  type: unpublished
+  authors:
+    - name: "DannyExperiments"
+  title: "The Red Letters of Gorskii 43 — A Complete Solution to the Name Riddle of June 1654"
+  year: 2026
+  version: "1.0.0"
+  doi: "10.5281/zenodo.25131807"

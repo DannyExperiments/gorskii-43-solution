@@ -1,0 +1,52 @@
+Arithmetic check on f. 123v 12 signs in rows [5, 8, 11, 16, 19]
+Control counts Counter({'ъ': 9, 'ѣ': 6, 'ь': 6})
+Base 156ѣ 0.273 19 ѣ
+Base 156ъ 0.267 -7 ъ
+Base 156ь 0.02 -8 ь
+Base 170ѣ 0.26 6 ѣ
+Base 170ъ 0.277 -2 ъ
+Base 170ь 0.031 -2 ь
+Base 187ѣ1 0.254 6 ѣ
+Base 187ь2 0.026 -7 ь
+Base 187ъ10 0.188 -14 ъ
+Base 187?end 0.292 -4 ъ
+Base 187?rim 0.184 8 ѣ
+Base 231ь5 0.024 -8 ь
+Base 231ъ5 0.32 -5 ъ
+Base 231ѣ5 0.222 23 ѣ
+Base 231Ъ5 0.358 -3 ъ
+Base 231ь8 0.027 -4 ь
+Base 231ъ8 0.343 -4 ъ
+Base 231ѣ8 0.222 16 ѣ
+Base 231ъ11 0.304 -3 ъ
+Base 231ь16 0.02 -6 ь
+Base 231ъ16 0.267 -9 ъ
+Base 231ѣ16 0.178 20 ѣ
+Base 231ъ19 0.279 -11 ъ
+median filter False threshold 65 missed [] two readings ъѣ
+median filter False threshold 70 missed [] two readings ъѣ
+median filter False threshold 75 missed [] two readings ъѣ
+median filter False threshold 80 missed [] two readings ъѣ
+median filter False threshold 85 missed [] two readings ъѣ
+median filter False threshold 90 missed [] two readings ъѣ
+median filter False threshold 95 missed ['170ѣ'] two readings ъѣ
+median filter False threshold 100 missed ['170ѣ'] two readings ъъ
+median filter False threshold 105 missed ['170ѣ', '231Ъ5'] two readings ъъ
+median filter False threshold 110 missed ['170ѣ', '231Ъ5'] two readings ъъ
+median filter False threshold 115 missed ['170ѣ', '187ѣ1', '231Ъ5'] two readings ъъ
+median filter False threshold 120 missed ['170ѣ', '187ѣ1', '231Ъ5'] two readings ъъ
+median filter False threshold 125 missed ['170ѣ', '187ѣ1'] two readings ъъ
+median filter True threshold 65 missed [] two readings ъѣ
+median filter True threshold 70 missed [] two readings ъѣ
+median filter True threshold 75 missed [] two readings ъѣ
+median filter True threshold 80 missed [] two readings ъѣ
+median filter True threshold 85 missed ['170ѣ'] two readings ъѣ
+median filter True threshold 90 missed ['170ѣ'] two readings ъѣ
+median filter True threshold 95 missed ['170ѣ'] two readings ъѣ
+median filter True threshold 100 missed ['170ѣ'] two readings ъъ
+median filter True threshold 105 missed ['170ѣ', '231Ъ5'] two readings ъъ
+median filter True threshold 110 missed ['170ѣ', '187ѣ1', '231Ъ5'] two readings ъъ
+median filter True threshold 115 missed ['170ѣ', '187ѣ1', '231Ъ5'] two readings ъъ
+median filter True threshold 120 missed ['170ѣ', '187ѣ1', '231Ъ5'] two readings ъъ
+median filter True threshold 125 missed ['170ѣ', '187ѣ1'] two readings ъъ
+Any control errors, readings and number of settings Counter({(True, 'ъъ'): 12, (False, 'ъѣ'): 10, (True, 'ъѣ'): 4})

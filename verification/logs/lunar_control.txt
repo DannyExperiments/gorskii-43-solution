@@ -1,0 +1,8 @@
+Most transitions matched (matches, lag, shift) [(21, 6, -7), (17, 1, -15), (15, 12, -14), (15, 5, 8), (14, 7, 13)]
+First six inputs ѣьоатд
+Mismatches (number, observed, predicted) [(16, 'ѳ', 'ф'), (26, 'п', 'в')]
+Predictions after the first six 22 of 24
+Simple continuation past 30 ѣьоат
+исѳзѡ 0 of 5 in the same positions
+оиъан 1 of 5 in the same positions
+оиълн 0 of 5 in the same positions

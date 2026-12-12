@@ -1,0 +1,10 @@
+Requirements through step 1 8 routes of 64
+Requirements through step 2 4 routes of 64
+Flags [(False, False, False, True, False, False), (False, False, False, True, True, False), (False, False, True, True, False, False), (False, False, True, True, True, False)]
+Requirements through step 3 1 routes of 64
+Flags [(False, False, False, True, False, False)]
+Unnumbered positions in the final band [(3, 'U'), (3, 'L'), (4, 'U'), (4, 'L'), (5, 'U'), (5, 'L'), (6, 'U'), (6, 'L'), (7, 'U'), (7, 'L')]
+Body ИОСИѲЪЗАѠН
+Upright top edge, read from the left ѢГА
+Split after the only yer ИОСИѲЪ ЗАѠНѢГА
+If the upper strip is reversed ЗАѠНАГѢ
